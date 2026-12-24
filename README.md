@@ -1,9 +1,6 @@
+# 🛒 FreshCart | E-Commerce Platform
 
-
-
-# 🛒 FershCart | E-Commerce Platform
-
-Welcome to FershCart, a modern, full-featured e-commerce platform built with the latest web technologies to deliver a seamless and professional shopping experience for users and customers. The project aims to provide a complete online store supporting all essential and advanced operations such as product browsing, cart management, orders, checkout, account management, and more—all with a modern, user-friendly interface.
+Welcome to FreshCart, a modern, full-featured e-commerce platform built with the latest web technologies to deliver a seamless and professional shopping experience for users and customers. The project aims to provide a complete online store supporting all essential and advanced operations such as product browsing, cart management, orders, checkout, account management, and more—all with a modern, user-friendly interface.
 
 The platform is designed to be flexible and scalable, with a focus on performance, security, and user experience, and supports all devices and screen sizes.
 
@@ -131,4 +128,3 @@ The project is organized for easy development, maintenance, and future scalabili
 - To purchase or add to wishlist, users are prompted to sign up/login.
 - After login, users can manage cart, orders, profile, and wishlist.
 - All pages are mobile-friendly and easy to use.
-
